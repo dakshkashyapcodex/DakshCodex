@@ -408,7 +408,15 @@ body {
     transition: 0.3s;
 
     border: 1px solid blue;
+	
 }
+
+.send-btn a{
+     
+	 color:white !important;
+	
+}
+
 
 .send-btn:hover {
     background: white;
