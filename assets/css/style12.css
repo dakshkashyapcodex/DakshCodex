@@ -1,0 +1,555 @@
+body {
+    background-color: black;
+}
+
+.cinema{
+	font-size:17px;
+}
+
+.blue{
+	color:#0067B9;
+}
+
+.img-border{
+	
+	border:2px solid blue;
+	border-radius:15px;
+	
+}
+.zoom-box {
+	
+  display:inline-block;	
+  overflow: hidden; /* Taaki zoom hone par image box se bahar na nikle */
+  border-radius: 15px; /* Optional: corners round karne ke liye */
+}
+
+.zoom-box img {
+  transition: transform 0.4s ease; /* Smooth zoom animation */
+  display: block;
+}
+
+.zoom-box:hover img {
+  transform: scale(1.1); /* 1.1 ka matlab 10% zoom in */
+}
+
+
+
+.first-content{
+	text-align:center;
+	background:#06162B;
+	padding:25px;
+}
+
+.first-content h1{
+	color:white;
+	font-weight:bold;
+	font-size:70px;
+}
+
+.first-content p{
+	color:white;
+	font-weight:bold;
+	font-size:20px;
+}
+
+
+.second-content{
+	background:#06162B;
+	padding:25px;
+}
+
+.second-content h1{
+	color:white;
+	font-weight:bold;
+	font-size:50px;
+}
+
+.second-content p{
+	color:white;
+	font-weight:bold;
+	font-size:20px;
+}
+
+
+
+.studio-logo {
+  width: 75px;
+  height: auto;
+  margin-right: 12px; /* Logo aur 'Daksh Digital' text ke beech thoda gap dene ke liye */
+}
+
+
+
+.capture-what {
+    display: flex;
+	background: #06162B;
+}
+
+.capture-what .box {
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 25px 20px;
+   
+}
+
+.capture-what .box img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.capture-what .box h1 {
+    font-size: 48px;
+    margin: 0 0 10px;
+	color:#0067B9;
+}
+
+
+
+.capture-what .box h2 {
+    font-size: 18px;
+    margin: 0 0 10px;
+	color:white;
+}
+
+.capture-what .box p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+	color:white;
+}
+
+@media (max-width: 768px) {
+    .capture-what .container {
+        flex-direction: column;
+        padding: 0 15px;
+    }
+
+    .capture-what .box {
+        width: 100%;
+    }
+}
+
+
+
+
+
+
+
+.about_us {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    padding: 40px 5%;
+    background: #06162B;
+	
+}
+
+.about_us > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.about_us .business {
+    width: 70%;
+    height: 10%;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+	margin-left:25px;
+}
+
+.about-content {
+    flex: 1;
+    min-width: 0;
+}
+
+@media (max-width: 768px) {
+    .about_us {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .about_us .business {
+        height: auto;
+    }
+}
+
+
+
+.about-content {
+    max-width: 550px;
+    padding: 15px 18px;
+    font-family: Arial, sans-serif;
+    color: white;
+	float:left;
+}
+
+.about-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.about-description {
+    font-size: 20px;
+    line-height: 1.25;
+    color: white;
+    margin: 0 0 14px;
+}
+
+.about-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px;
+}
+
+.about-list li {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+
+
+.start-up{
+	
+	color:white;
+	font-size:46px;
+}
+
+.m-left{
+	
+	margin-left:25px;
+	
+}
+
+
+
+.header-color{
+	background:#121C2B;
+}
+
+
+.send-btn {
+    border: none;
+    background:#00579F;
+    color: white;
+
+    padding: 14px 30px;
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+
+    border: 1px solid white;
+	
+	margin-right:20px;
+	
+}
+
+
+.send-btn:hover{
+	
+	color:black;
+	background:white;
+	
+}
+
+.nav-link{
+	
+	color:white;
+	font-weight:bold;
+}
+
+.search-icon{
+	color:white;
+	width:20px;
+}
+
+
+/* Heading Styling */
+.services-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 6px;
+}
+
+.services-subtitle {
+  font-size: 16px;
+  color: white;
+  margin-bottom: 0;
+}
+
+/* Image Box with Rounded Corners & Hover Zoom */
+.service-img-box {
+  position: relative;
+  width: 100%;
+  height: 360px; /* Isse sabhi 4 images ek barabar height ki dikhengi */
+  border-radius: 18px;
+  overflow: hidden;
+  margin-bottom: 14px;
+  background-color: #f3f4f6;
+}
+
+.service-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Image ko bina stretch kiye box mein fit karega */
+  transition: transform 0.45s ease;
+  display: block;
+}
+
+/* Mouse le jaane par smooth zoom */
+.service-card:hover .service-img-box img {
+  transform: scale(1.08);
+}
+
+/* "Most Popular" White Pill Badge */
+.popular-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background-color: #ffffff;
+  color: #111827;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 50px;
+  z-index: 2;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Card Ke Neeche Wala Text */
+.card-heading {
+  font-size: 19px;
+  font-weight: 700;
+  color:#00579F;
+  margin-bottom: 4px;
+}
+
+.card-subtext {
+  font-size: 14px;
+  color: white;
+  margin-bottom: 0;
+}
+
+.our-services{
+	background:#06162B;
+}
+
+.services-section{
+	background:#06162B;
+}
+
+
+
+/* ================= CONTACT SECTION ================= */
+.contact-assistance-section {
+  background-color: #06162B;
+  color: #0f172a;
+}
+
+.contact-main-title {
+  font-size: 38px;
+  font-weight: 800;
+  color: white;
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+
+.contact-subtext {
+  font-size: 15px;
+  color: white;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.blue-icon {
+  background-color: #eff6ff;
+  color: #0284c7;
+}
+
+.green-icon {
+  background-color: #ecfdf5;
+  color: #10b981;
+}
+
+.info-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.info-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+}
+
+/* ================= INQUIRY FORM ================= */
+.custom-input {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 13px 16px;
+  font-size: 14px;
+  color: #1e293b;
+  background-color: #ffffff;
+  box-shadow: none;
+}
+
+.custom-input::placeholder {
+  color: #94a3b8;
+}
+
+.custom-input:focus {
+  border-color: #0077cc;
+  box-shadow: 0 0 0 3px rgba(0, 119, 204, 0.12);
+}
+
+.custom-check .form-check-label {
+  font-size: 13px;
+  color: #475569;
+}
+
+.submit-inquiry-btn {
+  background-color: #0067B9;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.submit-inquiry-btn:hover {
+  background-color: #005fa3;
+  color: #ffffff;
+}
+
+/* ================= FOOTER SECTION ================= */
+.studio-footer {
+  background-color: #06162B;
+  border-top: 1px solid #f1f5f9;
+  color: #475569;
+}
+
+.footer-logo-badge {
+  width: 44px;
+  height: 44px;
+  background-color: #06162b;
+  color: #ffffff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.footer-brand-name {
+  font-weight: 800;
+  font-size: 17px;
+  color: white;
+  letter-spacing: 0.5px;
+}
+
+.footer-brand-tag {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: #94a3b8;
+}
+
+.footer-about-text {
+  font-size: 14px;
+  line-height: 1.65;
+  color: white;
+}
+
+.social-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #f1f5f9;
+  color: #334155;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-circle:hover {
+  background-color: #0077cc;
+  color: #ffffff;
+}
+
+.footer-col-title {
+  font-size: 13px;
+  font-weight: 800;
+  color: #0067B9;
+  letter-spacing: 0.5px;
+  margin-bottom: 16px;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  font-size: 14px;
+  color: white;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #0077cc;
+}
+
+.footer-bottom {
+  border-top: 1px solid #e2e8f0;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.btop{
+	
+  border-top: 1px solid #f1f5f9
+  
+}

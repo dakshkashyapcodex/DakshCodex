@@ -1,0 +1,210 @@
+ 
+ 
+ 
+/* Body Background */
+
+body {
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Main Login Background */
+
+.login-page {
+    background-color: #dceaff;
+    border-radius: 35px;
+    padding: 60px 60px;
+    width: 100%;
+    max-width: 1150px;
+    margin:20px auto;
+}
+
+
+/* White Login Box */
+
+.login-page .row {
+    background-color: #ffffff;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.10);
+}
+
+
+/* Left Image Section */
+
+.left-image {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f9ff;
+    padding: 30px;
+}
+
+.left-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* Right Form Section */
+
+.right-section {
+    padding: 60px 50px;
+}
+
+
+/* Heading */
+
+.right-section h1 {
+    font-size: 52px;
+    font-weight: bold;
+    color: #111827;
+    margin-bottom: 10px;
+}
+
+
+/* Subtitle */
+
+.subtitle {
+    font-size: 23px;
+    margin-bottom: 50px;
+    color: #111827;
+}
+
+
+/* Input Box */
+
+.input-box {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+
+/* Input Icons */
+
+.input-box i {
+    position: absolute;
+    left: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 25px;
+    color: #777;
+    z-index: 2;
+}
+
+
+/* Input Fields */
+
+.input-box .form-control {
+    height: 80px;
+    border: 2px solid #dddddd;
+    border-radius: 15px;
+    padding-left: 80px;
+    font-size: 21px;
+    box-shadow: none;
+}
+
+
+/* Forgot Password */
+
+.forgot-password {
+    text-align: right;
+    margin-bottom: 35px;
+}
+
+.forgot-password a {
+    color: #0755d9;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+
+/* Login Button */
+
+.login-btn {
+    width: 100%;
+    height: 80px;
+    border-radius: 15px;
+    font-size: 25px;
+    font-weight: 600;
+    background-color: #155bea;
+    border: none;
+}
+
+.login-btn:hover {
+    background-color: #0645c5;
+}
+
+
+/* Register Text */
+
+.register-text {
+    text-align: center;
+    margin-top: 35px;
+    font-size: 20px;
+    color: #374151;
+}
+
+.register-text a {
+    color: #0755d9;
+    text-decoration: none;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 767px) {
+
+    .login-page {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .left-image {
+        padding: 20px;
+    }
+
+    .left-image img {
+        max-height: 200px;
+    }
+
+    .right-section {
+        padding: 30px 20px;
+    }
+
+    .right-section h1 {
+        font-size: 32px;
+    }
+
+    .subtitle {
+        font-size: 18px;
+        margin-bottom: 30px;
+    }
+
+    .input-box .form-control {
+        height: 60px;
+        font-size: 16px;
+        padding-left: 60px;
+    }
+
+    .input-box i {
+        left: 20px;
+        font-size: 20px;
+    }
+
+    .login-btn {
+        height: 60px;
+        font-size: 20px;
+    }
+
+    .register-text {
+        font-size: 15px;
+    }
+
+}
+
+ 
+ 
