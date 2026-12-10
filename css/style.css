@@ -583,11 +583,29 @@ svg.bi.bi-arrow-down {
 	border-color:#4d7cff;
 }
 
+
+/* Portfolio Images */
+
+.portfolio-card img {
+       width: 100%;
+    height: 350px;
+    object-fit: fill;
+    display: block;
+}
+
+/* Portfolio Card */
+
+.portfolio-card {
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+
 .portfolio-card img{
 	
 	width:100%;
 	height:50%;
-	object-fit:contain;
+	object-fit:cover;
 	display:block;
 }
 
